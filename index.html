@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinball Breakout</title>
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <header class="game-header">
+        <h1>Breakout</h1>
+        <p>Rompe todos los bloques con la bola. Mueve la paleta con ← →. No dejes caer la bola.</p>
+        <div class="hud">
+            <span id="score">Puntaje: 0</span>
+            <span id="lives">Vidas: 3</span>
+            <span id="brick">Ladrillos restantes: 80</span>
+            <span id="status">Jugando</span>
+        </div>
+    </header>
+    <canvas id="miJuego" width="960" height="640"></canvas>
+    <script src="js/Breakout.js"></script>
+</body>
+</html>
